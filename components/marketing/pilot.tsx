@@ -2,7 +2,7 @@ import { SITE } from "@/lib/site"
 
 export function Pilot() {
   return (
-    <section className="sec f-porc pilot" id="demo">
+    <section className="sec f-pow pilot flat" id="demo">
       <div className="wrap">
         <p className="eyebrow rv" style={{ marginBottom: 28 }}>
           Poți fi printre primii

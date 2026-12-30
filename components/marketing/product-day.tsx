@@ -42,7 +42,7 @@ const STATS = [
 
 export function ProductDay() {
   return (
-    <section className="sec ink prod">
+    <section className="sec f-pow prod flat">
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">

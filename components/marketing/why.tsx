@@ -1,6 +1,6 @@
 export function Why() {
   return (
-    <section className="sec f-porc why">
+    <section className="sec f-pow why flat">
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">

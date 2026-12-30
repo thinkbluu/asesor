@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site"
 
 export function Safety() {
   return (
-    <section className="sec ink g safe">
+    <section className="sec f-pow safe flat">
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">

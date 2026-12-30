@@ -24,7 +24,7 @@ export const HOME_FAQ = [
 
 export function Faq() {
   return (
-    <section className="sec f-porc faq">
+    <section className="sec f-pow faq flat">
       <div className="wrap grid">
         <h2 className="h2 rv">
           Întrebări

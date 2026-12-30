@@ -163,7 +163,7 @@ const ROWS = [
 
 export function ModuleBoard() {
   return (
-    <section className="sec f-porc desk" id="module" style={{ paddingTop: 0 }}>
+    <section className="sec f-pow desk flat" id="module" style={{ paddingTop: 0 }}>
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">
@@ -193,7 +193,7 @@ export function ModuleBoard() {
                 </li>
               ))}
             </ol>
-            <div className="board" aria-label="Biroul de recepție: șase obiecte, câte unul pentru fiecare modul">
+            <div className="board flat" aria-label="Biroul de recepție: șase obiecte, câte unul pentru fiecare modul">
               {OBJECTS.map((o) => (
                 <figure className={`obj ${o.cls}`} key={o.cls}>
                   <Image src={o.src} alt={o.alt} width={1024} height={1024} sizes="(min-width: 1101px) 30vw, (min-width: 761px) 45vw, 50vw" />

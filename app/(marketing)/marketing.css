@@ -32,7 +32,7 @@
 /* textured fields */
 .mkt .util,.mkt .hero,.mkt .sec,.mkt .foot,.mkt .board,.mkt .phero{position:relative;isolation:isolate}
 .mkt .util::after,.mkt .hero::after,.mkt .sec::after,.mkt .foot::after,.mkt .board::after,.mkt .phero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:var(--grain),var(--satinf),var(--mottle);background-size:200px,400px,900px;mix-blend-mode:overlay;opacity:var(--tx-o)}
-.mkt .sec{padding:clamp(80px,10vw,150px) 0}
+.mkt .sec{padding:clamp(64px,7.5vw,112px) 0}
 .mkt .f-porc{background:var(--porcelain)} .f-pow{background:var(--powder)} .f-sat{background:var(--satin)}
 .mkt .ink{background:var(--lacquer);color:var(--porcelain);--rule:var(--rule-d);--tx-o:.22}
 .mkt .ink.g{background:var(--graphite)}
@@ -99,7 +99,7 @@
 .mkt .rows .res i{font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-right:.5em}
 .mkt .rows .more{display:none}
 .mkt .table.pinned .rows li .more{display:none}
-.mkt .board{container-type:inline-size;aspect-ratio:1/1.27;background:var(--satin);--tx-o:.5}
+.mkt .board{container-type:inline-size;aspect-ratio:1/1.27;background:var(--powder);border:1px solid var(--rule)}
 .mkt .board .lbl{position:absolute;left:16px;bottom:12px;font:400 10.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:rgba(19,21,22,.55)}
 .mkt .obj{position:absolute;margin:0}
 .mkt .obj img{width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 30px -22px rgba(19,21,22,.55)}
@@ -127,7 +127,7 @@
 .mkt .desk .demo{margin-top:22px;font:400 11px/1.4 var(--mono);letter-spacing:.06em;color:var(--ink-3)}
 /* produsul */
 .mkt .prod .top{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:end;margin-bottom:64px}
-.mkt .app{border-radius:10px;overflow:hidden;background:#fff;color:#0a0a0a;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 60px 120px -40px rgba(0,0,0,.8);display:grid;grid-template-columns:212px 1fr 300px;font:400 12.5px/1.35 var(--sans);min-height:640px}
+.mkt .app{border-radius:10px;overflow:hidden;background:#fff;color:#0a0a0a;box-shadow:0 0 0 1px rgba(19,21,22,.07),0 44px 80px -44px rgba(19,21,22,.35);display:grid;grid-template-columns:212px 1fr 300px;font:400 12.5px/1.35 var(--sans);min-height:640px}
 .mkt .app .side{background:#0b0c0d;color:#A6AAAD;padding:16px 10px}
 .mkt .app .side .b{display:flex;align-items:center;gap:9px;color:#fff;font:600 12px/1 var(--sans);letter-spacing:.2em;padding:4px 8px 18px}
 .mkt .app .side .b img{width:26px;filter:brightness(1.2)}
@@ -182,8 +182,8 @@
 .mkt .prod .under div{padding:22px 28px 0 0}
 .mkt .prod .under div+div{padding-left:28px;border-left:1px solid var(--rule)}
 .mkt .prod .under h3{font:400 24px/1.15 var(--serif);margin-bottom:8px;letter-spacing:-.01em}
-.mkt .prod .under p{color:#B5B9BB;font-size:14.5px}
-.mkt .prod .src{margin-top:24px;font:400 11px/1.4 var(--mono);letter-spacing:.06em;color:#8E9295}
+.mkt .prod .under p{color:var(--ink-2);font-size:14.5px}
+.mkt .prod .src{margin-top:24px;font:400 11px/1.4 var(--mono);letter-spacing:.06em;color:var(--ink-3)}
 /* cum începi */
 .mkt .how .top{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:end;margin-bottom:64px}
 .mkt .steps{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:72px;align-items:start}
@@ -233,7 +233,7 @@
 .mkt .safe dl div{padding:28px 32px 34px 0;border-bottom:1px solid var(--rule)}
 .mkt .safe dl div:not(:nth-child(3n+1)){padding-left:32px;border-left:1px solid var(--rule)}
 .mkt .safe dt{font:400 24px/1.15 var(--serif);margin-bottom:10px;letter-spacing:-.01em}
-.mkt .safe dd{color:#B5B9BB;font-size:14.5px}
+.mkt .safe dd{color:var(--ink-2);font-size:14.5px}
 .mkt .safe .lnk{margin-top:36px}
 /* pilot */
 .mkt .pilot .big{font:400 clamp(44px,6.4vw,104px)/.98 var(--serif);letter-spacing:-.03em;font-variation-settings:"opsz" 96;max-width:12em}
@@ -279,6 +279,12 @@
 .mkt .cta .side{border-top:1px solid var(--rule);padding-top:22px}
 .mkt .cta .side p{color:#B5B9BB}
 .mkt .cta .side a{color:var(--porcelain)}
+/* P20: CTA pe fundal bej (homepage + /functionalitati); benzile întunecate de pe /preturi și /despre păstrează .ink */
+.mkt .cta.light{padding:clamp(64px,7.5vw,112px) 0}
+.mkt .cta.light .big em{color:var(--em)}
+.mkt .cta.light .ctas .btn.pri{background:var(--em);color:#fff}
+.mkt .cta.light .side p{color:var(--ink-2)}
+.mkt .cta.light .side a{color:var(--ink)}
 .mkt .foot{background:var(--lacquer);color:#A9ADAF;font-size:14px;padding:0 0 40px;--tx-o:.2}
 .mkt .foot .grid{display:grid;grid-template-columns:4fr repeat(3,2fr);gap:40px;border-top:1px solid var(--rule-d);padding-top:48px}
 .mkt .foot h4{font:500 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#7D8184;margin-bottom:14px}
@@ -544,3 +550,10 @@
   .mkt .mobj{max-width:none}
   .mkt .fit h3{font-size:27px}
 }
+
+/* P20 · homepage: un singur fundal (bej .facts). Secțiunile cu .flat renunță la
+   textură (--tx-o:0) ca pixelii randati să fie exact var(--powder), și primesc
+   o linie-hairline la lățimea .wrap între ele. Ultima în fișier ca să bată
+   override-urile de --tx-o ale secțiunilor (.hero .16, .desk .34 etc.). */
+.mkt .flat{--tx-o:0}
+.mkt .sec.flat::before{content:"";display:block;height:1px;background:var(--rule);width:min(calc(100% - 2*var(--pad)),calc(var(--max) - 2*var(--pad)));margin:calc(clamp(64px,7.5vw,112px)*-1) auto 0}

@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site"
 
 export function FinalCta() {
   return (
-    <section className="sec ink cta" id="contact">
+    <section className="sec f-pow cta light flat" id="contact">
       <div className="wrap grid">
         <div>
           <p className="eyebrow rv" style={{ marginBottom: 26 }}>

@@ -10,7 +10,7 @@ export const CTA_BY_PLAN = {
 
 export function PricingTeaser() {
   return (
-    <section className="sec f-sat prices">
+    <section className="sec f-pow prices flat">
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">

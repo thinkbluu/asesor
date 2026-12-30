@@ -1,6 +1,6 @@
 export function HowItWorks() {
   return (
-    <section className="sec f-porc how" id="cum">
+    <section className="sec f-pow how flat" id="cum">
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">

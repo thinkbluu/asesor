@@ -1,6 +1,6 @@
 export function ForWhom() {
   return (
-    <section className="sec f-pow who" id="pentru-cine">
+    <section className="sec f-pow who flat" id="pentru-cine">
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">

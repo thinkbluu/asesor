@@ -6,7 +6,7 @@ const basic = getPlan("basic")
 
 export function Hero() {
   return (
-    <section className="hero">
+    <section className="hero flat">
       <div className="bg">
         <Image
           src="/img/obj-hero.webp"
