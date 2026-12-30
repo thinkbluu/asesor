@@ -9,7 +9,7 @@
   --em:#00704F; --em-l:#3DCB97;           /* smarald ASESOR — semnalul unic */
   --rule:rgba(19,21,22,.16); --rule-d:rgba(242,237,231,.16);
   --err:#A03123;                          /* funcțional — doar text, niciodată doar culoare */
-  --serif:"Bodoni Moda",ui-serif,Georgia,serif;
-  --sans:"Geist",ui-sans-serif,system-ui,sans-serif;
-  --mono:"Geist Mono",ui-monospace,SFMono-Regular,monospace;
+  --serif:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --sans:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --mono:"Hanken Grotesk",ui-monospace,SFMono-Regular,monospace;
 }

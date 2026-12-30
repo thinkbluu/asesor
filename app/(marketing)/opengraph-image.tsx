@@ -4,10 +4,10 @@ export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 export const alt = "ASESOR — Salonul tău merge mai bine când totul e clar."
 
-async function loadBodoni(): Promise<ArrayBuffer | null> {
+async function loadHanken(): Promise<ArrayBuffer | null> {
   try {
     // Without a browser User-Agent, Google Fonts serves TTF files.
-    const css = await fetch("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&display=swap").then(
+    const css = await fetch("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500&display=swap").then(
       (r) => r.text(),
     )
     const url = css.match(/src: url\((https:[^)]+\.ttf)\)/)?.[1]
@@ -19,10 +19,10 @@ async function loadBodoni(): Promise<ArrayBuffer | null> {
 }
 
 export default async function OpengraphImage() {
-  const font = await loadBodoni()
+  const font = await loadHanken()
   const options = {
     ...size,
-    ...(font ? { fonts: [{ name: "Bodoni Moda", data: font, style: "normal" as const }] } : {}),
+    ...(font ? { fonts: [{ name: "Hanken Grotesk", data: font, style: "normal" as const }] } : {}),
   }
   return new ImageResponse(
     (
@@ -54,9 +54,11 @@ export default async function OpengraphImage() {
           style={{
             margin: "28px 0 0",
             maxWidth: 900,
-            fontSize: 88,
-            lineHeight: 0.95,
-            letterSpacing: "-0.035em",
+            fontSize: 64,
+            lineHeight: 1.05,
+            letterSpacing: "-0.03em",
+            fontWeight: 500,
+            fontFamily: "Hanken Grotesk",
             display: "flex",
             flexDirection: "column",
           }}

@@ -228,7 +228,8 @@
 
   /* Etichete mono mici — secțiuni, câmpuri, coduri (ca .s și .blk h5 din machetă) */
   .mono-label {
-    font-family: var(--mono);
+    /* Pinned: /app keeps Geist Mono even though tokens.css retires it. */
+    font-family: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
     font-size: 9.5px;
     line-height: 1;
     font-weight: 500;

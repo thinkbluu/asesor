@@ -1,15 +1,6 @@
 import type { CSSProperties, ReactNode } from "react"
-import { Bodoni_Moda, Geist, Geist_Mono } from "next/font/google"
+import { hanken } from "@/lib/fonts"
 import { accentPair } from "@/lib/booking-logic"
-
-const bodoni = Bodoni_Moda({
-  subsets: ["latin", "latin-ext"],
-  style: ["normal", "italic"],
-  axes: ["opsz"],
-  display: "swap",
-})
-const geist = Geist({ subsets: ["latin", "latin-ext"], display: "swap" })
-const geistMono = Geist_Mono({ subsets: ["latin", "latin-ext"], display: "swap" })
 
 // Shared salon-branded shell for /booking/[slug], /booking/manage/[token] and
 // /feedback/[token] (P17). Sets the salon accent as --acc with a contrast-safe
@@ -43,9 +34,10 @@ export function SalonShell({
       className="bk"
       style={
         {
-          "--serif": bodoni.style.fontFamily,
-          "--sans": geist.style.fontFamily,
-          "--mono": geistMono.style.fontFamily,
+                    // P20: one family everywhere on the public site.
+          "--serif": hanken.style.fontFamily,
+          "--sans": hanken.style.fontFamily,
+          "--mono": hanken.style.fontFamily,
           "--acc": acc,
           "--acc-ink": ink,
         } as CSSProperties

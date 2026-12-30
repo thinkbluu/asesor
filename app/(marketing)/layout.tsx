@@ -1,19 +1,10 @@
 import type { Metadata } from "next"
-import { Bodoni_Moda, Geist, Geist_Mono } from "next/font/google"
 import type { CSSProperties } from "react"
 import "./marketing.css"
+import { hanken } from "@/lib/fonts"
 import { UtilBar } from "@/components/marketing/util-bar"
 import { SiteHeader } from "@/components/marketing/site-header"
 import { SiteFooter } from "@/components/marketing/site-footer"
-
-const bodoni = Bodoni_Moda({
-  subsets: ["latin", "latin-ext"],
-  style: ["normal", "italic"],
-  axes: ["opsz"],
-  display: "swap",
-})
-const geist = Geist({ subsets: ["latin", "latin-ext"], display: "swap" })
-const geistMono = Geist_Mono({ subsets: ["latin", "latin-ext"], display: "swap" })
 
 // The mockup gates reveal-hiding behind a `js` class added before first paint,
 // so content stays fully visible when JS never runs.
@@ -27,9 +18,10 @@ export default function MarketingLayout({ children }: { children: React.ReactNod
       suppressHydrationWarning
       style={
         {
-          "--serif": bodoni.style.fontFamily,
-          "--sans": geist.style.fontFamily,
-          "--mono": geistMono.style.fontFamily,
+          // P20: one family everywhere on the public site.
+          "--serif": hanken.style.fontFamily,
+          "--sans": hanken.style.fontFamily,
+          "--mono": hanken.style.fontFamily,
         } as CSSProperties
       }
     >
