@@ -15,18 +15,20 @@ const STAFF = [
 ]
 
 // [ora, coloana, clasă, titlu, clientă, status, înălțime px]
+// rând de oră = 56px; blocurile (1h/1,5h/2h) stau la 3px sub top și rămân
+// în interiorul rândurilor lor: 52 ≤ 56-3, 79+3 ≤ 2×56-2, 108+3 ≤ 2×56-1
 const APPOINTMENTS: [string, number, string, string, string, string, number][] = [
-  ["09:00", 1, "fin", "Tuns dame", "Carmen D.", "Finalizat", 40],
-  ["09:00", 2, "fin", "Vopsit rădăcini", "Elena V.", "Finalizat", 86],
-  ["10:00", 3, "fin", "Manichiură gel", "Ana S.", "Finalizat", 40],
-  ["10:00", 4, "fin", "Tratament facial", "Laura G.", "Finalizat", 63],
-  ["11:00", 1, "prog", "Tuns dame", "Irina P.", "În desfășurare", 40],
-  ["11:00", 3, "prog", "Manichiură gel", "Roxana T.", "În desfășurare", 63],
-  ["12:00", 2, "conf", "Vopsit rădăcini", "Diana M. · online", "Confirmat", 86],
-  ["12:00", 4, "conf", "Tratament facial", "Monica R.", "Confirmat", 63],
-  ["13:00", 1, "conf", "Tuns dame", "online", "Confirmat", 40],
-  ["13:00", 3, "wait", "Manichiură gel", "whatsapp", "În așteptare", 40],
-  ["14:00", 4, "wait", "Tratament facial", "telefon", "În așteptare", 40],
+  ["09:00", 1, "fin", "Tuns dame", "Carmen D.", "Finalizat", 52],
+  ["09:00", 2, "fin", "Vopsit rădăcini", "Elena V.", "Finalizat", 108],
+  ["10:00", 3, "fin", "Manichiură gel", "Ana S.", "Finalizat", 52],
+  ["10:00", 4, "fin", "Tratament facial", "Laura G.", "Finalizat", 79],
+  ["11:00", 1, "prog", "Tuns dame", "Irina P.", "În desfășurare", 52],
+  ["11:00", 3, "prog", "Manichiură gel", "Roxana T.", "În desfășurare", 79],
+  ["12:00", 2, "conf", "Vopsit rădăcini", "Diana M. · online", "Confirmat", 108],
+  ["12:00", 4, "conf", "Tratament facial", "Monica R.", "Confirmat", 79],
+  ["13:00", 1, "conf", "Tuns dame", "online", "Confirmat", 52],
+  ["13:00", 3, "wait", "Manichiură gel", "whatsapp", "În așteptare", 52],
+  ["14:00", 4, "wait", "Tratament facial", "telefon", "În așteptare", 52],
 ]
 
 const HOURS = ["09:00", "10:00", "11:00", "12:00", "13:00", "14:00"]
@@ -113,9 +115,9 @@ export function ProductDay() {
               ))}
             </div>
             <div className="cal">
-              <div className="hd" style={{ height: 44 }} />
+              <div className="hd" style={{ height: 56 }} />
               {STAFF.map((s) => (
-                <div className={`hd ${s.span ?? ""}`} style={{ height: 44 }} key={s.name}>
+                <div className={`hd ${s.span ?? ""}`} style={{ height: 56 }} key={s.name}>
                   <b>{s.name}</b>
                   <small>{s.role}</small>
                 </div>
@@ -139,7 +141,7 @@ export function ProductDay() {
                   })}
                 </div>
               ))}
-              <div className="now" style={{ top: "calc(44px + 2.66*46px)" }} />
+              <div className="now" style={{ top: "calc(56px + 2.66*56px)" }} />
             </div>
           </div>
           <aside className="client">

@@ -153,8 +153,8 @@
 .mkt .cal .hd{font-size:11.5px;padding:8px 8px;border-bottom:1px solid #ececec;border-left:1px solid #f2f2f2}
 .mkt .cal .hd b{display:block;font-weight:600;color:#0a0a0a}
 .mkt .cal .hd small{color:#8a8a8a}
-.mkt .cal .t{font:400 10.5px/1 var(--mono);color:#9a9a9a;height:46px;padding-top:4px;border-bottom:1px solid #f4f4f4}
-.mkt .cal .c{height:46px;border-left:1px solid #f2f2f2;border-bottom:1px solid #f4f4f4;position:relative}
+.mkt .cal .t{font:400 10.5px/1 var(--mono);color:#9a9a9a;height:56px;padding-top:4px;border-bottom:1px solid #f4f4f4}
+.mkt .cal .c{height:56px;border-left:1px solid #f2f2f2;border-bottom:1px solid #f4f4f4;position:relative}
 .mkt .ap{position:absolute;left:4px;right:4px;top:3px;border-radius:5px;padding:6px 7px;font-size:11px;line-height:1.3;background:#F4F4F3;border-left:2px solid #A3A3A3;z-index:1}
 .mkt .ap b{display:block;font-weight:600;font-size:11.5px}
 .mkt .ap .st{font:500 9.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-top:4px;display:block;color:#6b6b6b}
@@ -193,7 +193,7 @@
 .mkt .steps h3{font:600 24px/1.2 var(--serif);letter-spacing:-.01em;margin-bottom:12px}
 .mkt .steps p{color:var(--ink-2);max-width:32em}
 .mkt .steps .k{display:inline-block;margin-top:16px;font:600 12px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
-.mkt .steps .mig{margin-top:28px;font-size:14.5px;color:var(--ink-2)}
+.mkt .steps.mig{margin-top:28px;font-size:14.5px;color:var(--ink-2)}
 .mkt .phone{position:sticky;top:60px;width:300px;margin-left:auto;background:#0b0c0d;border-radius:44px;padding:11px;box-shadow:0 50px 80px -40px rgba(19,21,22,.6),inset 0 0 0 1px #2a2d2f}
 .mkt .phone .scr{background:#fff;border-radius:34px;overflow:hidden;font:400 12.5px/1.35 var(--sans);color:#0a0a0a}
 .mkt .phone .url{padding:14px 18px 10px;text-align:center;font:400 10.5px/1 var(--mono);color:#737373;border-bottom:1px solid #f0f0f0}
@@ -248,7 +248,7 @@
 .mkt .plan+.plan{padding-left:32px;border-left:1px solid var(--rule)}
 .mkt .plan .nm{display:flex;justify-content:space-between;align-items:baseline;font:600 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .mkt .plan .nm span{color:var(--em);letter-spacing:.08em}
-.mkt .plan .for{color:var(--ink-2);font-size:14.5px;margin-top:10px;min-height:2.9em}
+.mkt .plan .for{color:var(--ink-2);font-size:14.5px;margin-top:10px;min-height:3.2em}
 /* P20: zona prețului (pr + bill) are înălțime fixă — Premium, fără preț,
    rămâne goală dar aliniază listele celor trei carduri pe desktop. */
 .mkt .plan .przone{min-height:122px}
@@ -306,6 +306,8 @@
 .mkt .phero .in{min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:56px}
 .mkt .phero .display{font-size:clamp(42px,6.2vw,92px)}
 .mkt .phero .lede{margin-top:28px}
+/* P20-fix: lede-ul se termină înainte de biroul din poză (de la 761px în sus) */
+@media (min-width:761px){.mkt .phero .lede{max-width:min(34em,38vw)}}
 .mkt .toggle{display:inline-flex;margin-top:36px;border:1px solid var(--ink);border-radius:3px}
 .mkt .toggle button{appearance:none;border:0;background:none;font:600 15px/1 var(--sans);padding:0 18px;min-height:44px;cursor:pointer;color:var(--ink)}
 .mkt .toggle button.on{background:var(--ink);color:var(--porcelain)}
@@ -391,6 +393,7 @@
   .mkt .safe dl div,.mkt .safe dl div:nth-child(even){padding:22px 0!important;border-left:0!important}
   .mkt .plans{grid-template-columns:1fr}
   .mkt .plan,.mkt .plan+.plan{padding:28px 0 32px;border-left:0;border-bottom:1px solid var(--rule)}
+  .mkt .plan .for{min-height:0}
   .mkt .plan .pr b{font-size:56px}
   /* P20: pe mobil cardul Premium nu lasă gol în locul prețului */
   .mkt .plan .przone{min-height:0;height:auto}
@@ -406,7 +409,7 @@
   .mkt .phero .bg img{position:relative !important;inset:auto !important;width:100% !important;height:auto !important;aspect-ratio:4/3;object-position:80% 62%}
   .mkt .phero .bg::after{background:linear-gradient(180deg,var(--powder) 0%,rgba(236,220,206,0) 30%)}
   .mkt .phero{display:flex;flex-direction:column}
-  .mkt .phero .in{order:1;padding-top:136px;min-height:0;padding-bottom:24px}
+  .mkt .phero .in{order:1;padding-top:136px;min-height:0;padding-bottom:24px;width:100%}
   .mkt .phero .bg{order:2}
   .mkt .cmp{font-size:13px}
   .mkt .cmp th,.mkt .cmp td{padding-right:8px}
@@ -434,6 +437,7 @@
 .mkt .dimg img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:60% 40%;box-shadow:0 18px 30px -22px rgba(19,21,22,.55)}
 /* P20: două rânduri împart înălțimea imaginii — fără gol sub text pe desktop */
 .mkt .drows{border-bottom:1px solid var(--rule);display:grid;grid-auto-rows:1fr}
+@media (min-width:761px){.mkt .drows{align-self:stretch}}
 .mkt .drow{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px 48px;padding:36px 0;border-top:1px solid var(--rule);align-content:center}
 .mkt .drow h2{font:500 26px/1.15 var(--serif);letter-spacing:-.015em}
 .mkt .drow p{color:var(--ink-2);font-size:16.5px;line-height:1.6;max-width:36em}
@@ -537,7 +541,7 @@
 .mkt .mobj .twin{left:5%;bottom:calc(5% + 22px);max-width:90%}
 @media (min-width:1101px){.mkt .mod.rev .mcol{order:-1}}
 /* în curând */
-.mkt .soon{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 64px;align-items:start}
+.mkt .soon{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px 64px;align-items:start;margin-top:64px}
 .mkt .soon h3{font:italic 500 20px/1.2 var(--serif);color:var(--ink)}
 .mkt .soon ul{border-top:1px solid var(--rule)}
 .mkt .soon li{padding:12px 0;border-bottom:1px solid var(--rule);font-size:14.5px;color:var(--ink-2)}
@@ -567,6 +571,8 @@
    o linie-hairline la lățimea .wrap între ele. Ultima în fișier ca să bată
    override-urile de --tx-o ale secțiunilor (.hero .16, .desk .34 etc.). */
 .mkt .flat{--tx-o:0}
-.mkt .sec.flat::before{content:"";display:block;height:1px;background:var(--rule);width:min(calc(100% - 2*var(--pad)),calc(var(--max) - 2*var(--pad)));margin:calc(clamp(64px,7.5vw,112px)*-1) auto 0}
+/* linia iese din flux (position:absolute) — padding-ul secțiunii rămâne
+   întreg deasupra conținutului; la 1440px = 108px linie→text, la 390px = 64px */
+.mkt .sec.flat::before{content:"";position:absolute;top:0;left:50%;translate:-50% 0;height:1px;background:var(--rule);width:min(calc(100% - 2*var(--pad)),calc(var(--max) - 2*var(--pad)));margin:0}
 /* P20 · cifre aliniate peste tot unde apar prețuri, ore și cantități */
 .mkt .app .kpis b,.mkt .app .stats b,.mkt .app .fm,.mkt .phone .slots,.mkt .phone .days span b{font-variant-numeric:tabular-nums}

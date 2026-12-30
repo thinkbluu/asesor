@@ -69,7 +69,9 @@
 .au-ferr{font-size:12.5px;line-height:1.45;color:var(--err)}
 .au-hint{font-size:12.5px;line-height:1.45;color:var(--ink-3)}
 
+/* P20-fix: ~16px între subtitlu și aviz, respectiv între butoane și link */
 .au-alert{
+  margin-top:16px;
   border:1px solid var(--rule);border-radius:3px;padding:11px 13px;
   font-size:13.5px;line-height:1.5;color:var(--ink);
 }
@@ -100,7 +102,8 @@
 }
 .au-check{display:flex;align-items:flex-start;gap:10px;padding-bottom:8px;font-size:13.5px;line-height:1.5;color:var(--ink-2)}
 
-.au-alt{margin-top:22px;text-align:center;font-size:14px;color:var(--ink-2)}
+/* .au .au-alt ca să bată reset-ul .au p (specificitate mai mare) */
+.au .au-alt{margin-top:16px;text-align:center;font-size:14px;color:var(--ink-2)}
 .au-center{text-align:center}
 .au-mono{font-family:var(--mono)}
 .au-ok{color:var(--em)}

@@ -163,7 +163,7 @@ const ROWS = [
 
 export function ModuleBoard() {
   return (
-    <section className="sec f-pow desk flat" id="module" style={{ paddingTop: 0 }}>
+    <section className="sec f-pow desk flat" id="module">
       <div className="wrap">
         <div className="top">
           <h2 className="h2 rv">
