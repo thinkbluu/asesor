@@ -53,11 +53,11 @@ export default function PreturiPage() {
       <section className="phero">
         <div className="bg">
           <Image
-            src="/img/obj-preturi.webp"
-            alt="Trei sticluțe de ojă în mărimi crescătoare — nud, argintiu, negru — pe fond porțelan"
+            src="/img/preturi-salon.webp"
+            alt="Interior de salon de beauty cu masă de manichiură, în lumină naturală și tonuri de bej"
             fill
             priority
-            sizes="(min-width: 761px) 54vw, 100vw"
+            sizes="100vw"
           />
         </div>
         <div className="wrap in">
@@ -85,7 +85,7 @@ export default function PreturiPage() {
         <div className="wrap">
           <PricingPlans plans={planCards} showYearly={SHOW_YEARLY} />
           <div className="foot-n">
-            <span>Trei sticluțe, trei mărimi: alegi după câți oameni lucrează în salon, nu după câte funcții „ar trebui” să ai.</span>
+            <span>Alegi după câți oameni lucrează în salon, nu după câte funcții „ar trebui” să ai.</span>
           </div>
         </div>
       </section>
