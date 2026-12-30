@@ -15,7 +15,7 @@ import type { SetariBranding } from "@/lib/mappers/setari"
 import { saveSetariBrandingAction } from "@/app/app/setari/actions"
 
 const PRESET_COLORS = [
-  "#00704F", // default ASESOR
+  "#4E633F", // default ASESOR
   "#0A0A0A", // black
   "#1A1A2E", // navy
   "#D4A853", // gold

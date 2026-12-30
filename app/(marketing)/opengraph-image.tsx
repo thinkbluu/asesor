@@ -65,10 +65,10 @@ export default async function OpengraphImage() {
         >
           <span>Salonul tău</span>
           <span>merge mai bine</span>
-          <span style={{ fontStyle: "italic", color: "#00704F" }}>când totul e clar.</span>
+          <span style={{ fontStyle: "italic", color: "#4E633F" }}>când totul e clar.</span>
         </p>
         <div style={{ marginTop: 40, display: "flex", alignItems: "center", gap: 14 }}>
-          <div style={{ width: 44, height: 6, background: "#00704F" }} />
+          <div style={{ width: 44, height: 6, background: "#4E633F" }} />
           <p style={{ margin: 0, fontSize: 22, color: "#4B4F52", fontFamily: "sans-serif" }}>
             14 zile gratuit · Programări, clienți, echipă, stocuri, venituri
           </p>

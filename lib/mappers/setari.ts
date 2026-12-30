@@ -183,7 +183,7 @@ export function mapSalonToBranding(salon: SalonRow): SetariBranding {
   return {
     slug: salon.slug,
     logoUrl: str(raw.logo_url, ""),
-    primaryColor: str(raw.primary_color, "#00704F"),
+    primaryColor: str(raw.primary_color, "#4E633F"),
     welcomeTitle: str(raw.welcome_title, `Bine ai venit la ${salon.name}`),
     welcomeSubtitle: str(raw.welcome_subtitle, "Programează-te rapid și ușor, 24/7"),
     coverImageUrl: str(raw.cover_image_url, ""),

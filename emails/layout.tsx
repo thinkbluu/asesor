@@ -32,7 +32,7 @@ interface EmailLayoutProps {
 }
 
 // Smarald ASESOR — the fallback accent when the salon has no branding colour.
-const EM = "#00704F"
+const EM = "#4E633F"
 const PORCELAIN = "#F2EDE7"
 const PAPER = "#FBF9F6"
 const INK = "#131516"

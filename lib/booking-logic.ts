@@ -162,7 +162,7 @@ function relativeLuminance(hex: string): number {
 }
 
 export function accentPair(color: string | null | undefined): { acc: string; ink: string } {
-  const acc = normalizeHex(color) ?? "#00704F"
+  const acc = normalizeHex(color) ?? "#4E633F"
   const lum = relativeLuminance(acc)
   const vsWhite = 1.05 / (lum + 0.05)
   const vsInk = (lum + 0.05) / (relativeLuminance("#131516") + 0.05)

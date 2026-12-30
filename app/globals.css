@@ -7,7 +7,7 @@
 
 /* ── ASESOR app tokens — paleta din machetă («Ziua salonului, pe un singur ecran»).
    Light: fundal porțelan, panouri hârtie, text ink, primary smarald --em.
-   Dark: fundal #0E1011, panouri #1A1D1F, primary #3DCB97 cu text ink. ── */
+   Dark: fundal #0E1011, panouri #1A1D1F, primary #A9BF93 cu text ink. ── */
 
 :root {
   --background: #F2EDE7;
@@ -16,8 +16,8 @@
   --card-foreground: #131516;
   --popover: #FBF9F6;
   --popover-foreground: #131516;
-  --primary: #00704F;
-  --primary-hover: #005C41;
+  --primary: #4E633F;
+  --primary-hover: #3F5133;
   --primary-foreground: #FFFFFF;
   --secondary: #EAE3DA;
   --secondary-foreground: #131516;
@@ -29,8 +29,8 @@
   --destructive-foreground: #FFFFFF;
   --border: rgba(19, 21, 22, 0.12);
   --input: rgba(19, 21, 22, 0.16);
-  --ring: #00704F;
-  --chart-1: #00704F;
+  --ring: #4E633F;
+  --chart-1: #4E633F;
   --chart-2: #131516;
   --chart-3: #8A8A8A;
   --chart-4: #B0234E;
@@ -43,7 +43,7 @@
   --sidebar-accent: #1C1F21;
   --sidebar-accent-foreground: #FFFFFF;
   --sidebar-border: rgba(255, 255, 255, 0.08);
-  --sidebar-ring: #3DCB97;
+  --sidebar-ring: #4E633F;
   /* text secundar / helper — comutabile pe temă (ink-2 / ink-3 din machetă) */
   --ink-2-app: #4B4F52;
   --ink-3-app: #5F6366;
@@ -56,8 +56,8 @@
   --card-foreground: #F2EDE7;
   --popover: #1A1D1F;
   --popover-foreground: #F2EDE7;
-  --primary: #3DCB97;
-  --primary-hover: #63D6AB;
+  --primary: #A9BF93;
+  --primary-hover: #BCCFA8;
   --primary-foreground: #0E1011;
   --secondary: #23272A;
   --secondary-foreground: #F2EDE7;
@@ -69,8 +69,8 @@
   --destructive-foreground: #0E1011;
   --border: rgba(242, 237, 231, 0.14);
   --input: rgba(242, 237, 231, 0.18);
-  --ring: #3DCB97;
-  --chart-1: #3DCB97;
+  --ring: #A9BF93;
+  --chart-1: #A9BF93;
   --chart-2: #F2EDE7;
   --chart-3: #8A8A8A;
   --chart-4: #D6577E;
@@ -82,7 +82,7 @@
   --sidebar-accent: #1C1F21;
   --sidebar-accent-foreground: #FFFFFF;
   --sidebar-border: rgba(255, 255, 255, 0.08);
-  --sidebar-ring: #3DCB97;
+  --sidebar-ring: #A9BF93;
   --ink-2-app: #B9BDBF;
   --ink-3-app: #A6AAAD;
   /* roșul de semnal trebuie să rămână lizibil pe panourile întunecate */
