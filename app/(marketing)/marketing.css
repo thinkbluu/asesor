@@ -249,6 +249,9 @@
 .mkt .plan .nm{display:flex;justify-content:space-between;align-items:baseline;font:600 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .mkt .plan .nm span{color:var(--em);letter-spacing:.08em}
 .mkt .plan .for{color:var(--ink-2);font-size:14.5px;margin-top:10px;min-height:2.9em}
+/* P20: zona prețului (pr + bill) are înălțime fixă — Premium, fără preț,
+   rămâne goală dar aliniază listele celor trei carduri pe desktop. */
+.mkt .plan .przone{min-height:122px}
 .mkt .plan .pr{display:flex;align-items:baseline;gap:10px;margin:26px 0 4px}
 .mkt .plan .pr b{font:500 68px/.9 var(--serif);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .mkt .plan .pr small{font-size:14px;color:var(--ink-2)}
@@ -386,6 +389,8 @@
   .mkt .plans{grid-template-columns:1fr}
   .mkt .plan,.mkt .plan+.plan{padding:28px 0 32px;border-left:0;border-bottom:1px solid var(--rule)}
   .mkt .plan .pr b{font-size:56px}
+  /* P20: pe mobil cardul Premium nu lasă gol în locul prețului */
+  .mkt .plan .przone{min-height:0;height:auto}
   .mkt .faq summary{font-size:20px}
   .mkt .faq details p{padding-right:0}
   .mkt .cta .big{font-size:clamp(32px,9.5vw,44px)}

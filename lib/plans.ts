@@ -48,6 +48,9 @@ export const PLANS = [
     stripePriceIdYearly: process.env.STRIPE_PRICE_PREMIUM_YEARLY,
     monthly: 199,
     yearly: 159,
+    // P20: preț pe cerere pe site-ul public; monthly/yearly rămân pentru
+    // Stripe și aplicație, dar nu se afișează în cardurile de marketing.
+    priceOnRequest: true,
     maxUsers: null,
     maxClients: null,
     description: "Pentru saloane mari și lanțuri în creștere",

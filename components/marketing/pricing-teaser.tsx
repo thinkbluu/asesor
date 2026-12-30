@@ -23,6 +23,7 @@ export function PricingTeaser() {
         <div className="plans rv">
           {PLANS.map((plan) => {
             const cta = CTA_BY_PLAN[plan.id]
+            const onRequest = "priceOnRequest" in plan && plan.priceOnRequest === true
             return (
               <div className={`plan${"highlighted" in plan && plan.highlighted ? " pro" : ""}`} key={plan.id}>
                 <div className="nm">
@@ -30,11 +31,19 @@ export function PricingTeaser() {
                   {"highlighted" in plan && plan.highlighted && <span>Recomandat</span>}
                 </div>
                 <p className="for">{plan.description}</p>
-                <div className="pr">
-                  <b>{plan.monthly}</b>
-                  <small>RON / lună</small>
+                {/* Zona prețului are înălțime fixă și rămâne goală pentru Premium
+                    (preț pe cerere) ca listele de avantaje să alinieze pe desktop. */}
+                <div className="przone">
+                  {!onRequest && (
+                    <>
+                      <div className="pr">
+                        <b>{plan.monthly}</b>
+                        <small>RON / lună</small>
+                      </div>
+                      <p className="bill">Facturat lunar</p>
+                    </>
+                  )}
                 </div>
-                <p className="bill">Facturat lunar</p>
                 <ul>
                   {plan.features.slice(0, 4).map((f) => (
                     <li key={f} className={f.startsWith("Tot din") ? "p" : undefined}>

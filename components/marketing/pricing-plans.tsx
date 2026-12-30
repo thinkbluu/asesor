@@ -6,8 +6,10 @@ import { useState } from "react"
 export interface PlanCard {
   id: string
   name: string
-  monthly: number
-  yearly: number
+  /** Omitted for price-on-request plans so the price never reaches the client. */
+  monthly?: number
+  yearly?: number
+  priceOnRequest?: boolean
   description: string
   features: string[]
   highlighted: boolean
@@ -52,11 +54,19 @@ export function PricingPlans({ plans, showYearly }: { plans: PlanCard[]; showYea
               {plan.highlighted && <span>Recomandat</span>}
             </div>
             <p className="for">{plan.description}</p>
-            <div className="pr">
-              <b>{yearly ? plan.yearly : plan.monthly}</b>
-              <small>RON / lună</small>
+            {/* Zona prețului are înălțime fixă și rămâne goală pentru Premium
+                (preț pe cerere) ca listele de avantaje să alinieze pe desktop. */}
+            <div className="przone">
+              {plan.monthly !== undefined && (
+                <>
+                  <div className="pr">
+                    <b>{yearly ? plan.yearly : plan.monthly}</b>
+                    <small>RON / lună</small>
+                  </div>
+                  <p className="bill">{yearly ? "pe lună, facturat anual" : "Facturat lunar"}</p>
+                </>
+              )}
             </div>
-            <p className="bill">{yearly ? "pe lună, facturat anual" : "Facturat lunar"}</p>
             <ul>
               {plan.features.map((f) => (
                 <li key={f} className={f.startsWith("Tot din") ? "p" : undefined}>

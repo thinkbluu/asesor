@@ -10,13 +10,14 @@ import { MarketingMotion } from "@/components/marketing/marketing-motion"
 
 const basic = getPlan("basic")
 const pro = getPlan("pro")
-const premium = getPlan("premium")
 
 const planCards: PlanCard[] = PLANS.map((plan) => ({
   id: plan.id,
   name: plan.name,
-  monthly: plan.monthly,
-  yearly: plan.yearly,
+  // Premium e „preț pe cerere": prețul nu se trimite deloc către client.
+  ...("priceOnRequest" in plan && plan.priceOnRequest === true
+    ? { priceOnRequest: true }
+    : { monthly: plan.monthly, yearly: plan.yearly }),
   description: plan.description,
   features: [...plan.features],
   highlighted: "highlighted" in plan && plan.highlighted === true,
@@ -105,7 +106,7 @@ export default function PreturiPage() {
                 <th scope="col" aria-label="Modul" />
                 <th scope="col">Basic · {basic.monthly}</th>
                 <th scope="col">Pro · {pro.monthly}</th>
-                <th scope="col">Premium · {premium.monthly}</th>
+                <th scope="col">Premium</th>
               </tr>
             </thead>
             <tbody>
