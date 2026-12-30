@@ -432,8 +432,9 @@
 .mkt .dgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 88px;align-items:start}
 .mkt .dimg{margin:0}
 .mkt .dimg img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:60% 40%;box-shadow:0 18px 30px -22px rgba(19,21,22,.55)}
-.mkt .drows{border-bottom:1px solid var(--rule)}
-.mkt .drow{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px 48px;padding:36px 0;border-top:1px solid var(--rule)}
+/* P20: două rânduri împart înălțimea imaginii — fără gol sub text pe desktop */
+.mkt .drows{border-bottom:1px solid var(--rule);display:grid;grid-auto-rows:1fr}
+.mkt .drow{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px 48px;padding:36px 0;border-top:1px solid var(--rule);align-content:center}
 .mkt .drow h2{font:500 26px/1.15 var(--serif);letter-spacing:-.015em}
 .mkt .drow p{color:var(--ink-2);font-size:16.5px;line-height:1.6;max-width:36em}
 /* P16 · /contact */

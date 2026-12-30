@@ -57,10 +57,6 @@ export default function DesprePage() {
                 Datele rămân ale salonului, mereu.
               </p>
             </div>
-            <div className="drow rv">
-              <h2>Cine suntem</h2>
-              <p>ASESOR e dezvoltat în Timișoara de {SITE.legalEntity}.</p>
-            </div>
           </div>
         </div>
       </section>
